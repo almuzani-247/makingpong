@@ -1,0 +1,10 @@
+{
+  "FolderOrderSettings":[
+    {"name":"assets","order":1,"path":"folders/assets.yy",},
+    {"name":"object","order":2,"path":"folders/object.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"ob_ball","order":1,"path":"objects/ob_ball/ob_ball.yy",},
+    {"name":"sp_bar","order":3,"path":"sprites/sp_bar/sp_bar.yy",},
+  ],
+}
